@@ -1,4 +1,2 @@
 # Badges 
-#fefmomdfol
-as
-#dgjh
+
